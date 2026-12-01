@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T06:10:18.895Z",
+  "generatedAt": "2026-12-01T06:08:50.296Z",
   "papers": {
     "doi:10.1371/journal.pone.0295069": {
       "title": "Longitudinal brain structure changes in Parkinson's disease: a replication study",
@@ -24,8 +24,8 @@
       "adsReads": 0,
       "biorxivPdfs": null,
       "biorxivViews": null,
-      "plosTotal": 2397,
-      "plosPdfs": 1414,
+      "plosTotal": 2405,
+      "plosPdfs": 1417,
       "zenodoDownloads": null,
       "zenodoViews": null,
       "dataCiteDownloads": null,
@@ -80,10 +80,10 @@
           "url": "https://doi.org/10.1371/journal.pone.0295069"
         },
         "plos": {
-          "total": 2397,
-          "pdf": 1414,
-          "html": 727,
-          "xml": 256,
+          "total": 2405,
+          "pdf": 1417,
+          "html": 728,
+          "xml": 260,
           "url": "https://doi.org/10.1371/journal.pone.0295069"
         },
         "ads": {
@@ -122,8 +122,8 @@
       "adsReads": 0,
       "biorxivPdfs": null,
       "biorxivViews": null,
-      "plosTotal": 2397,
-      "plosPdfs": 1414,
+      "plosTotal": 2405,
+      "plosPdfs": 1417,
       "zenodoDownloads": null,
       "zenodoViews": null,
       "dataCiteDownloads": null,
@@ -178,10 +178,10 @@
           "url": "https://doi.org/10.1371/journal.pone.0295069"
         },
         "plos": {
-          "total": 2397,
-          "pdf": 1414,
-          "html": 727,
-          "xml": 256,
+          "total": 2405,
+          "pdf": 1417,
+          "html": 728,
+          "xml": 260,
           "url": "https://doi.org/10.1371/journal.pone.0295069"
         },
         "ads": {
@@ -211,7 +211,7 @@
       "publishedDoi": null,
       "isOa": true,
       "oaStatus": "green",
-      "citations": 2,
+      "citations": 3,
       "influentialCitations": 0,
       "openAlexCitations": 2,
       "crossrefCitations": null,
@@ -241,7 +241,7 @@
       "sources": {
         "semanticScholar": {
           "title": "Stochastic Rounding in Low-Precision Transformer Inference: A Variable-Precision Emulation Study of a Small GPT-2",
-          "citations": 2,
+          "citations": 3,
           "influentialCitations": 0,
           "year": 2026,
           "url": "https://www.semanticscholar.org/paper/0110396e7d85c64314ad096bfcdca36e02301b0a"
@@ -289,7 +289,7 @@
       "publishedDoi": null,
       "isOa": true,
       "oaStatus": "green",
-      "citations": 2,
+      "citations": 3,
       "influentialCitations": 0,
       "openAlexCitations": 2,
       "crossrefCitations": null,
@@ -319,7 +319,7 @@
       "sources": {
         "semanticScholar": {
           "title": "Stochastic Rounding in Low-Precision Transformer Inference: A Variable-Precision Emulation Study of a Small GPT-2",
-          "citations": 2,
+          "citations": 3,
           "influentialCitations": 0,
           "year": 2026,
           "url": "https://www.semanticscholar.org/paper/0110396e7d85c64314ad096bfcdca36e02301b0a"
@@ -376,8 +376,8 @@
       "adsReads": 269,
       "biorxivPdfs": null,
       "biorxivViews": null,
-      "plosTotal": 2050,
-      "plosPdfs": 1393,
+      "plosTotal": 2056,
+      "plosPdfs": 1396,
       "zenodoDownloads": null,
       "zenodoViews": null,
       "dataCiteDownloads": null,
@@ -432,10 +432,10 @@
           "url": "https://doi.org/10.1371/journal.pone.0296725"
         },
         "plos": {
-          "total": 2050,
-          "pdf": 1393,
+          "total": 2056,
+          "pdf": 1396,
           "html": 356,
-          "xml": 301,
+          "xml": 304,
           "url": "https://doi.org/10.1371/journal.pone.0296725"
         },
         "ads": {
@@ -473,8 +473,8 @@
       "adsReads": 269,
       "biorxivPdfs": null,
       "biorxivViews": null,
-      "plosTotal": 2050,
-      "plosPdfs": 1393,
+      "plosTotal": 2056,
+      "plosPdfs": 1396,
       "zenodoDownloads": null,
       "zenodoViews": null,
       "dataCiteDownloads": null,
@@ -529,10 +529,10 @@
           "url": "https://doi.org/10.1371/journal.pone.0296725"
         },
         "plos": {
-          "total": 2050,
-          "pdf": 1393,
+          "total": 2056,
+          "pdf": 1396,
           "html": 356,
-          "xml": 301,
+          "xml": 304,
           "url": "https://doi.org/10.1371/journal.pone.0296725"
         },
         "ads": {
@@ -584,7 +584,7 @@
       "githubViews": 89,
       "githubUniqueViews": 65,
       "githubRepos": null,
-      "dockerPulls": 5500,
+      "dockerPulls": 5502,
       "pypiDownloads": null,
       "pypiMonthly": null,
       "npmDownloads": null,
@@ -603,7 +603,7 @@
         },
         "docker": {
           "title": "verificarlo/verificarlo",
-          "pulls": 5500,
+          "pulls": 5502,
           "stars": 1,
           "url": "https://hub.docker.com/r/verificarlo/verificarlo"
         }
@@ -646,7 +646,7 @@
       "githubViews": 89,
       "githubUniqueViews": 65,
       "githubRepos": null,
-      "dockerPulls": 5500,
+      "dockerPulls": 5502,
       "pypiDownloads": null,
       "pypiMonthly": null,
       "npmDownloads": null,
@@ -665,7 +665,7 @@
         },
         "docker": {
           "title": "verificarlo/verificarlo",
-          "pulls": 5500,
+          "pulls": 5502,
           "stars": 1,
           "url": "https://hub.docker.com/r/verificarlo/verificarlo"
         }
@@ -708,7 +708,7 @@
       "githubViews": 89,
       "githubUniqueViews": 65,
       "githubRepos": null,
-      "dockerPulls": 5500,
+      "dockerPulls": 5502,
       "pypiDownloads": null,
       "pypiMonthly": null,
       "npmDownloads": null,
@@ -727,7 +727,7 @@
         },
         "docker": {
           "title": "verificarlo/verificarlo",
-          "pulls": 5500,
+          "pulls": 5502,
           "stars": 1,
           "url": "https://hub.docker.com/r/verificarlo/verificarlo"
         }
