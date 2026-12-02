@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T06:08:50.296Z",
+  "generatedAt": "2026-12-02T06:09:03.197Z",
   "papers": {
     "doi:10.1371/journal.pone.0295069": {
       "title": "Longitudinal brain structure changes in Parkinson's disease: a replication study",
@@ -24,8 +24,8 @@
       "adsReads": 0,
       "biorxivPdfs": null,
       "biorxivViews": null,
-      "plosTotal": 2405,
-      "plosPdfs": 1417,
+      "plosTotal": 2409,
+      "plosPdfs": 1418,
       "zenodoDownloads": null,
       "zenodoViews": null,
       "dataCiteDownloads": null,
@@ -43,13 +43,6 @@
       "pypiMonthly": null,
       "npmDownloads": null,
       "sources": {
-        "semanticScholar": {
-          "title": "Longitudinal brain structure changes in Parkinson’s disease: A replication study",
-          "citations": 11,
-          "influentialCitations": 0,
-          "year": 2023,
-          "url": "https://www.semanticscholar.org/paper/eafe98571ec6ec98e2eaf8a3feab819b7660c57e"
-        },
         "openAlex": {
           "title": "Longitudinal brain structure changes in Parkinson’s disease: A replication study",
           "citations": 11,
@@ -80,10 +73,10 @@
           "url": "https://doi.org/10.1371/journal.pone.0295069"
         },
         "plos": {
-          "total": 2405,
-          "pdf": 1417,
-          "html": 728,
-          "xml": 260,
+          "total": 2409,
+          "pdf": 1418,
+          "html": 729,
+          "xml": 262,
           "url": "https://doi.org/10.1371/journal.pone.0295069"
         },
         "ads": {
@@ -122,8 +115,8 @@
       "adsReads": 0,
       "biorxivPdfs": null,
       "biorxivViews": null,
-      "plosTotal": 2405,
-      "plosPdfs": 1417,
+      "plosTotal": 2409,
+      "plosPdfs": 1418,
       "zenodoDownloads": null,
       "zenodoViews": null,
       "dataCiteDownloads": null,
@@ -141,13 +134,6 @@
       "pypiMonthly": null,
       "npmDownloads": null,
       "sources": {
-        "semanticScholar": {
-          "title": "Longitudinal brain structure changes in Parkinson’s disease: A replication study",
-          "citations": 11,
-          "influentialCitations": 0,
-          "year": 2023,
-          "url": "https://www.semanticscholar.org/paper/eafe98571ec6ec98e2eaf8a3feab819b7660c57e"
-        },
         "openAlex": {
           "title": "Longitudinal brain structure changes in Parkinson’s disease: A replication study",
           "citations": 11,
@@ -178,10 +164,10 @@
           "url": "https://doi.org/10.1371/journal.pone.0295069"
         },
         "plos": {
-          "total": 2405,
-          "pdf": 1417,
-          "html": 728,
-          "xml": 260,
+          "total": 2409,
+          "pdf": 1418,
+          "html": 729,
+          "xml": 262,
           "url": "https://doi.org/10.1371/journal.pone.0295069"
         },
         "ads": {
@@ -213,7 +199,7 @@
       "oaStatus": "green",
       "citations": 3,
       "influentialCitations": 0,
-      "openAlexCitations": 2,
+      "openAlexCitations": 3,
       "crossrefCitations": null,
       "dataCiteCitations": 0,
       "openCitationsCount": null,
@@ -248,14 +234,14 @@
         },
         "openAlex": {
           "title": "Stochastic Rounding in Low-Precision Transformer Inference: A Variable-Precision Emulation Study of a Small GPT-2",
-          "citations": 2,
+          "citations": 3,
           "isOa": true,
           "oaStatus": "green",
           "year": 2026,
           "countsByYear": [
             {
               "year": 2026,
-              "cited_by_count": 2
+              "cited_by_count": 3
             }
           ],
           "url": "https://doi.org/10.48550/arxiv.2610.01889"
@@ -291,7 +277,7 @@
       "oaStatus": "green",
       "citations": 3,
       "influentialCitations": 0,
-      "openAlexCitations": 2,
+      "openAlexCitations": 3,
       "crossrefCitations": null,
       "dataCiteCitations": 0,
       "openCitationsCount": null,
@@ -326,14 +312,14 @@
         },
         "openAlex": {
           "title": "Stochastic Rounding in Low-Precision Transformer Inference: A Variable-Precision Emulation Study of a Small GPT-2",
-          "citations": 2,
+          "citations": 3,
           "isOa": true,
           "oaStatus": "green",
           "year": 2026,
           "countsByYear": [
             {
               "year": 2026,
-              "cited_by_count": 2
+              "cited_by_count": 3
             }
           ],
           "url": "https://doi.org/10.48550/arxiv.2610.01889"
@@ -376,8 +362,8 @@
       "adsReads": 269,
       "biorxivPdfs": null,
       "biorxivViews": null,
-      "plosTotal": 2056,
-      "plosPdfs": 1396,
+      "plosTotal": 2061,
+      "plosPdfs": 1397,
       "zenodoDownloads": null,
       "zenodoViews": null,
       "dataCiteDownloads": null,
@@ -432,10 +418,10 @@
           "url": "https://doi.org/10.1371/journal.pone.0296725"
         },
         "plos": {
-          "total": 2056,
-          "pdf": 1396,
-          "html": 356,
-          "xml": 304,
+          "total": 2061,
+          "pdf": 1397,
+          "html": 357,
+          "xml": 307,
           "url": "https://doi.org/10.1371/journal.pone.0296725"
         },
         "ads": {
@@ -473,8 +459,8 @@
       "adsReads": 269,
       "biorxivPdfs": null,
       "biorxivViews": null,
-      "plosTotal": 2056,
-      "plosPdfs": 1396,
+      "plosTotal": 2061,
+      "plosPdfs": 1397,
       "zenodoDownloads": null,
       "zenodoViews": null,
       "dataCiteDownloads": null,
@@ -529,10 +515,10 @@
           "url": "https://doi.org/10.1371/journal.pone.0296725"
         },
         "plos": {
-          "total": 2056,
-          "pdf": 1396,
-          "html": 356,
-          "xml": 304,
+          "total": 2061,
+          "pdf": 1397,
+          "html": 357,
+          "xml": 307,
           "url": "https://doi.org/10.1371/journal.pone.0296725"
         },
         "ads": {
@@ -576,7 +562,7 @@
       "zenodoViews": null,
       "dataCiteDownloads": null,
       "dataCiteViews": null,
-      "githubStars": 104,
+      "githubStars": 105,
       "githubForks": 29,
       "githubDownloads": 50,
       "githubClones": 979,
@@ -592,7 +578,7 @@
         "github": {
           "title": "verificarlo/verificarlo",
           "description": "A tool for debugging and assessing floating point precision and reproducibility.",
-          "stars": 104,
+          "stars": 105,
           "forks": 29,
           "downloads": 50,
           "clones": null,
@@ -638,7 +624,7 @@
       "zenodoViews": null,
       "dataCiteDownloads": null,
       "dataCiteViews": null,
-      "githubStars": 104,
+      "githubStars": 105,
       "githubForks": 29,
       "githubDownloads": 50,
       "githubClones": 979,
@@ -654,7 +640,7 @@
         "github": {
           "title": "verificarlo/verificarlo",
           "description": "A tool for debugging and assessing floating point precision and reproducibility.",
-          "stars": 104,
+          "stars": 105,
           "forks": 29,
           "downloads": 50,
           "clones": null,
@@ -700,7 +686,7 @@
       "zenodoViews": null,
       "dataCiteDownloads": null,
       "dataCiteViews": null,
-      "githubStars": 104,
+      "githubStars": 105,
       "githubForks": 29,
       "githubDownloads": 50,
       "githubClones": 979,
@@ -716,7 +702,7 @@
         "github": {
           "title": "verificarlo/verificarlo",
           "description": "A tool for debugging and assessing floating point precision and reproducibility.",
-          "stars": 104,
+          "stars": 105,
           "forks": 29,
           "downloads": 50,
           "clones": null,
