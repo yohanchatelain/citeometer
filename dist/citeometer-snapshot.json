@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T06:10:00.223Z",
+  "generatedAt": "2026-12-04T06:06:49.510Z",
   "papers": {
     "doi:10.1371/journal.pone.0295069": {
       "title": "Longitudinal brain structure changes in Parkinson's disease: a replication study",
@@ -17,15 +17,15 @@
       "oaStatus": "gold",
       "citations": 12,
       "influentialCitations": 0,
-      "openAlexCitations": 11,
+      "openAlexCitations": 12,
       "crossrefCitations": 12,
       "dataCiteCitations": null,
       "openCitationsCount": 6,
       "adsReads": 0,
       "biorxivPdfs": null,
       "biorxivViews": null,
-      "plosTotal": 2414,
-      "plosPdfs": 1421,
+      "plosTotal": 2418,
+      "plosPdfs": 1424,
       "zenodoDownloads": null,
       "zenodoViews": null,
       "dataCiteDownloads": null,
@@ -52,7 +52,7 @@
         },
         "openAlex": {
           "title": "Longitudinal brain structure changes in Parkinson’s disease: A replication study",
-          "citations": 11,
+          "citations": 12,
           "isOa": true,
           "oaStatus": "gold",
           "year": 2024,
@@ -63,7 +63,7 @@
             },
             {
               "year": 2025,
-              "cited_by_count": 2
+              "cited_by_count": 3
             },
             {
               "year": 2024,
@@ -80,10 +80,10 @@
           "url": "https://doi.org/10.1371/journal.pone.0295069"
         },
         "plos": {
-          "total": 2414,
-          "pdf": 1421,
+          "total": 2418,
+          "pdf": 1424,
           "html": 730,
-          "xml": 263,
+          "xml": 264,
           "url": "https://doi.org/10.1371/journal.pone.0295069"
         },
         "ads": {
@@ -115,15 +115,15 @@
       "oaStatus": "gold",
       "citations": 12,
       "influentialCitations": 0,
-      "openAlexCitations": 11,
+      "openAlexCitations": 12,
       "crossrefCitations": 12,
       "dataCiteCitations": null,
       "openCitationsCount": 6,
       "adsReads": 0,
       "biorxivPdfs": null,
       "biorxivViews": null,
-      "plosTotal": 2414,
-      "plosPdfs": 1421,
+      "plosTotal": 2418,
+      "plosPdfs": 1424,
       "zenodoDownloads": null,
       "zenodoViews": null,
       "dataCiteDownloads": null,
@@ -150,7 +150,7 @@
         },
         "openAlex": {
           "title": "Longitudinal brain structure changes in Parkinson’s disease: A replication study",
-          "citations": 11,
+          "citations": 12,
           "isOa": true,
           "oaStatus": "gold",
           "year": 2024,
@@ -161,7 +161,7 @@
             },
             {
               "year": 2025,
-              "cited_by_count": 2
+              "cited_by_count": 3
             },
             {
               "year": 2024,
@@ -178,10 +178,10 @@
           "url": "https://doi.org/10.1371/journal.pone.0295069"
         },
         "plos": {
-          "total": 2414,
-          "pdf": 1421,
+          "total": 2418,
+          "pdf": 1424,
           "html": 730,
-          "xml": 263,
+          "xml": 264,
           "url": "https://doi.org/10.1371/journal.pone.0295069"
         },
         "ads": {
@@ -362,8 +362,8 @@
       "adsReads": 269,
       "biorxivPdfs": null,
       "biorxivViews": null,
-      "plosTotal": 2064,
-      "plosPdfs": 1398,
+      "plosTotal": 2068,
+      "plosPdfs": 1401,
       "zenodoDownloads": null,
       "zenodoViews": null,
       "dataCiteDownloads": null,
@@ -381,6 +381,13 @@
       "pypiMonthly": null,
       "npmDownloads": null,
       "sources": {
+        "semanticScholar": {
+          "title": "Numerical stability of DeepGOPlus inference",
+          "citations": 4,
+          "influentialCitations": 0,
+          "year": 2022,
+          "url": "https://www.semanticscholar.org/paper/30d63561bc582cded3e6cd9c79491608ed0a7669"
+        },
         "openAlex": {
           "title": "Numerical stability of DeepGOPlus inference",
           "citations": 3,
@@ -410,11 +417,17 @@
           "publisher": "Public Library of Science (PLoS)",
           "url": "https://doi.org/10.1371/journal.pone.0296725"
         },
+        "europePmc": {
+          "title": "Numerical stability of DeepGOPlus inference.",
+          "citations": 0,
+          "pmcid": "PMC10824456",
+          "url": "https://europepmc.org/article/PMC/PMC10824456"
+        },
         "plos": {
-          "total": 2064,
-          "pdf": 1398,
+          "total": 2068,
+          "pdf": 1401,
           "html": 357,
-          "xml": 309,
+          "xml": 310,
           "url": "https://doi.org/10.1371/journal.pone.0296725"
         },
         "ads": {
@@ -452,8 +465,8 @@
       "adsReads": 269,
       "biorxivPdfs": null,
       "biorxivViews": null,
-      "plosTotal": 2064,
-      "plosPdfs": 1398,
+      "plosTotal": 2068,
+      "plosPdfs": 1401,
       "zenodoDownloads": null,
       "zenodoViews": null,
       "dataCiteDownloads": null,
@@ -471,6 +484,13 @@
       "pypiMonthly": null,
       "npmDownloads": null,
       "sources": {
+        "semanticScholar": {
+          "title": "Numerical stability of DeepGOPlus inference",
+          "citations": 4,
+          "influentialCitations": 0,
+          "year": 2022,
+          "url": "https://www.semanticscholar.org/paper/30d63561bc582cded3e6cd9c79491608ed0a7669"
+        },
         "openAlex": {
           "title": "Numerical stability of DeepGOPlus inference",
           "citations": 3,
@@ -500,11 +520,17 @@
           "publisher": "Public Library of Science (PLoS)",
           "url": "https://doi.org/10.1371/journal.pone.0296725"
         },
+        "europePmc": {
+          "title": "Numerical stability of DeepGOPlus inference.",
+          "citations": 0,
+          "pmcid": "PMC10824456",
+          "url": "https://europepmc.org/article/PMC/PMC10824456"
+        },
         "plos": {
-          "total": 2064,
-          "pdf": 1398,
+          "total": 2068,
+          "pdf": 1401,
           "html": 357,
-          "xml": 309,
+          "xml": 310,
           "url": "https://doi.org/10.1371/journal.pone.0296725"
         },
         "ads": {
@@ -548,7 +574,7 @@
       "zenodoViews": null,
       "dataCiteDownloads": null,
       "dataCiteViews": null,
-      "githubStars": 105,
+      "githubStars": 106,
       "githubForks": 29,
       "githubDownloads": 50,
       "githubClones": 979,
@@ -556,7 +582,7 @@
       "githubViews": 89,
       "githubUniqueViews": 65,
       "githubRepos": null,
-      "dockerPulls": 5504,
+      "dockerPulls": 5517,
       "pypiDownloads": null,
       "pypiMonthly": null,
       "npmDownloads": null,
@@ -564,7 +590,7 @@
         "github": {
           "title": "verificarlo/verificarlo",
           "description": "A tool for debugging and assessing floating point precision and reproducibility.",
-          "stars": 105,
+          "stars": 106,
           "forks": 29,
           "downloads": 50,
           "clones": null,
@@ -575,7 +601,7 @@
         },
         "docker": {
           "title": "verificarlo/verificarlo",
-          "pulls": 5504,
+          "pulls": 5517,
           "stars": 1,
           "url": "https://hub.docker.com/r/verificarlo/verificarlo"
         }
@@ -610,7 +636,7 @@
       "zenodoViews": null,
       "dataCiteDownloads": null,
       "dataCiteViews": null,
-      "githubStars": 105,
+      "githubStars": 106,
       "githubForks": 29,
       "githubDownloads": 50,
       "githubClones": 979,
@@ -618,7 +644,7 @@
       "githubViews": 89,
       "githubUniqueViews": 65,
       "githubRepos": null,
-      "dockerPulls": 5504,
+      "dockerPulls": 5517,
       "pypiDownloads": null,
       "pypiMonthly": null,
       "npmDownloads": null,
@@ -626,7 +652,7 @@
         "github": {
           "title": "verificarlo/verificarlo",
           "description": "A tool for debugging and assessing floating point precision and reproducibility.",
-          "stars": 105,
+          "stars": 106,
           "forks": 29,
           "downloads": 50,
           "clones": null,
@@ -637,7 +663,7 @@
         },
         "docker": {
           "title": "verificarlo/verificarlo",
-          "pulls": 5504,
+          "pulls": 5517,
           "stars": 1,
           "url": "https://hub.docker.com/r/verificarlo/verificarlo"
         }
@@ -672,7 +698,7 @@
       "zenodoViews": null,
       "dataCiteDownloads": null,
       "dataCiteViews": null,
-      "githubStars": 105,
+      "githubStars": 106,
       "githubForks": 29,
       "githubDownloads": 50,
       "githubClones": 979,
@@ -680,7 +706,7 @@
       "githubViews": 89,
       "githubUniqueViews": 65,
       "githubRepos": null,
-      "dockerPulls": 5504,
+      "dockerPulls": 5517,
       "pypiDownloads": null,
       "pypiMonthly": null,
       "npmDownloads": null,
@@ -688,7 +714,7 @@
         "github": {
           "title": "verificarlo/verificarlo",
           "description": "A tool for debugging and assessing floating point precision and reproducibility.",
-          "stars": 105,
+          "stars": 106,
           "forks": 29,
           "downloads": 50,
           "clones": null,
@@ -699,7 +725,7 @@
         },
         "docker": {
           "title": "verificarlo/verificarlo",
-          "pulls": 5504,
+          "pulls": 5517,
           "stars": 1,
           "url": "https://hub.docker.com/r/verificarlo/verificarlo"
         }
