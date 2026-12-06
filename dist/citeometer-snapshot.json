@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T06:07:13.239Z",
+  "generatedAt": "2026-12-06T06:06:22.438Z",
   "papers": {
     "doi:10.1371/journal.pone.0295069": {
       "title": "Longitudinal brain structure changes in Parkinson's disease: a replication study",
@@ -24,8 +24,8 @@
       "adsReads": 0,
       "biorxivPdfs": null,
       "biorxivViews": null,
-      "plosTotal": 2432,
-      "plosPdfs": 1432,
+      "plosTotal": 2441,
+      "plosPdfs": 1437,
       "zenodoDownloads": null,
       "zenodoViews": null,
       "dataCiteDownloads": null,
@@ -43,6 +43,13 @@
       "pypiMonthly": null,
       "npmDownloads": null,
       "sources": {
+        "semanticScholar": {
+          "title": "Longitudinal brain structure changes in Parkinson’s disease: A replication study",
+          "citations": 11,
+          "influentialCitations": 0,
+          "year": 2023,
+          "url": "https://www.semanticscholar.org/paper/eafe98571ec6ec98e2eaf8a3feab819b7660c57e"
+        },
         "openAlex": {
           "title": "Longitudinal brain structure changes in Parkinson’s disease: A replication study",
           "citations": 14,
@@ -73,10 +80,10 @@
           "url": "https://doi.org/10.1371/journal.pone.0295069"
         },
         "plos": {
-          "total": 2432,
-          "pdf": 1432,
-          "html": 735,
-          "xml": 265,
+          "total": 2441,
+          "pdf": 1437,
+          "html": 737,
+          "xml": 267,
           "url": "https://doi.org/10.1371/journal.pone.0295069"
         },
         "ads": {
@@ -115,8 +122,8 @@
       "adsReads": 0,
       "biorxivPdfs": null,
       "biorxivViews": null,
-      "plosTotal": 2432,
-      "plosPdfs": 1432,
+      "plosTotal": 2441,
+      "plosPdfs": 1437,
       "zenodoDownloads": null,
       "zenodoViews": null,
       "dataCiteDownloads": null,
@@ -134,6 +141,13 @@
       "pypiMonthly": null,
       "npmDownloads": null,
       "sources": {
+        "semanticScholar": {
+          "title": "Longitudinal brain structure changes in Parkinson’s disease: A replication study",
+          "citations": 11,
+          "influentialCitations": 0,
+          "year": 2023,
+          "url": "https://www.semanticscholar.org/paper/eafe98571ec6ec98e2eaf8a3feab819b7660c57e"
+        },
         "openAlex": {
           "title": "Longitudinal brain structure changes in Parkinson’s disease: A replication study",
           "citations": 14,
@@ -164,10 +178,10 @@
           "url": "https://doi.org/10.1371/journal.pone.0295069"
         },
         "plos": {
-          "total": 2432,
-          "pdf": 1432,
-          "html": 735,
-          "xml": 265,
+          "total": 2441,
+          "pdf": 1437,
+          "html": 737,
+          "xml": 267,
           "url": "https://doi.org/10.1371/journal.pone.0295069"
         },
         "ads": {
@@ -225,13 +239,6 @@
       "pypiMonthly": null,
       "npmDownloads": null,
       "sources": {
-        "semanticScholar": {
-          "title": "Stochastic Rounding in Low-Precision Transformer Inference: A Variable-Precision Emulation Study of a Small GPT-2",
-          "citations": 3,
-          "influentialCitations": 0,
-          "year": 2026,
-          "url": "https://www.semanticscholar.org/paper/0110396e7d85c64314ad096bfcdca36e02301b0a"
-        },
         "openAlex": {
           "title": "Stochastic Rounding in Low-Precision Transformer Inference: A Variable-Precision Emulation Study of a Small GPT-2",
           "citations": 3,
@@ -303,13 +310,6 @@
       "pypiMonthly": null,
       "npmDownloads": null,
       "sources": {
-        "semanticScholar": {
-          "title": "Stochastic Rounding in Low-Precision Transformer Inference: A Variable-Precision Emulation Study of a Small GPT-2",
-          "citations": 3,
-          "influentialCitations": 0,
-          "year": 2026,
-          "url": "https://www.semanticscholar.org/paper/0110396e7d85c64314ad096bfcdca36e02301b0a"
-        },
         "openAlex": {
           "title": "Stochastic Rounding in Low-Precision Transformer Inference: A Variable-Precision Emulation Study of a Small GPT-2",
           "citations": 3,
@@ -362,8 +362,8 @@
       "adsReads": 269,
       "biorxivPdfs": null,
       "biorxivViews": null,
-      "plosTotal": 2071,
-      "plosPdfs": 1403,
+      "plosTotal": 2078,
+      "plosPdfs": 1405,
       "zenodoDownloads": null,
       "zenodoViews": null,
       "dataCiteDownloads": null,
@@ -428,10 +428,10 @@
           "url": "https://europepmc.org/article/PMC/PMC10824456"
         },
         "plos": {
-          "total": 2071,
-          "pdf": 1403,
-          "html": 357,
-          "xml": 311,
+          "total": 2078,
+          "pdf": 1405,
+          "html": 358,
+          "xml": 315,
           "url": "https://doi.org/10.1371/journal.pone.0296725"
         },
         "ads": {
@@ -469,8 +469,8 @@
       "adsReads": 269,
       "biorxivPdfs": null,
       "biorxivViews": null,
-      "plosTotal": 2071,
-      "plosPdfs": 1403,
+      "plosTotal": 2078,
+      "plosPdfs": 1405,
       "zenodoDownloads": null,
       "zenodoViews": null,
       "dataCiteDownloads": null,
@@ -535,10 +535,10 @@
           "url": "https://europepmc.org/article/PMC/PMC10824456"
         },
         "plos": {
-          "total": 2071,
-          "pdf": 1403,
-          "html": 357,
-          "xml": 311,
+          "total": 2078,
+          "pdf": 1405,
+          "html": 358,
+          "xml": 315,
           "url": "https://doi.org/10.1371/journal.pone.0296725"
         },
         "ads": {
@@ -590,7 +590,7 @@
       "githubViews": 89,
       "githubUniqueViews": 65,
       "githubRepos": null,
-      "dockerPulls": 5518,
+      "dockerPulls": 5539,
       "pypiDownloads": null,
       "pypiMonthly": null,
       "npmDownloads": null,
@@ -609,7 +609,7 @@
         },
         "docker": {
           "title": "verificarlo/verificarlo",
-          "pulls": 5518,
+          "pulls": 5539,
           "stars": 1,
           "url": "https://hub.docker.com/r/verificarlo/verificarlo"
         }
@@ -652,7 +652,7 @@
       "githubViews": 89,
       "githubUniqueViews": 65,
       "githubRepos": null,
-      "dockerPulls": 5518,
+      "dockerPulls": 5539,
       "pypiDownloads": null,
       "pypiMonthly": null,
       "npmDownloads": null,
@@ -671,7 +671,7 @@
         },
         "docker": {
           "title": "verificarlo/verificarlo",
-          "pulls": 5518,
+          "pulls": 5539,
           "stars": 1,
           "url": "https://hub.docker.com/r/verificarlo/verificarlo"
         }
@@ -714,7 +714,7 @@
       "githubViews": 89,
       "githubUniqueViews": 65,
       "githubRepos": null,
-      "dockerPulls": 5518,
+      "dockerPulls": 5539,
       "pypiDownloads": null,
       "pypiMonthly": null,
       "npmDownloads": null,
@@ -733,7 +733,7 @@
         },
         "docker": {
           "title": "verificarlo/verificarlo",
-          "pulls": 5518,
+          "pulls": 5539,
           "stars": 1,
           "url": "https://hub.docker.com/r/verificarlo/verificarlo"
         }
