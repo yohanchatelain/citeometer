@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T06:07:27.990Z",
+  "generatedAt": "2026-12-09T06:08:37.856Z",
   "papers": {
     "doi:10.1371/journal.pone.0295069": {
       "title": "Longitudinal brain structure changes in Parkinson's disease: a replication study",
@@ -24,8 +24,8 @@
       "adsReads": 0,
       "biorxivPdfs": null,
       "biorxivViews": null,
-      "plosTotal": 2449,
-      "plosPdfs": 1439,
+      "plosTotal": 2453,
+      "plosPdfs": 1442,
       "zenodoDownloads": null,
       "zenodoViews": null,
       "dataCiteDownloads": null,
@@ -43,13 +43,6 @@
       "pypiMonthly": null,
       "npmDownloads": null,
       "sources": {
-        "semanticScholar": {
-          "title": "Longitudinal brain structure changes in Parkinson’s disease: A replication study",
-          "citations": 11,
-          "influentialCitations": 0,
-          "year": 2023,
-          "url": "https://www.semanticscholar.org/paper/eafe98571ec6ec98e2eaf8a3feab819b7660c57e"
-        },
         "openAlex": {
           "title": "Longitudinal brain structure changes in Parkinson’s disease: A replication study",
           "citations": 14,
@@ -80,10 +73,10 @@
           "url": "https://doi.org/10.1371/journal.pone.0295069"
         },
         "plos": {
-          "total": 2449,
-          "pdf": 1439,
+          "total": 2453,
+          "pdf": 1442,
           "html": 739,
-          "xml": 271,
+          "xml": 272,
           "url": "https://doi.org/10.1371/journal.pone.0295069"
         },
         "ads": {
@@ -122,8 +115,8 @@
       "adsReads": 0,
       "biorxivPdfs": null,
       "biorxivViews": null,
-      "plosTotal": 2449,
-      "plosPdfs": 1439,
+      "plosTotal": 2453,
+      "plosPdfs": 1442,
       "zenodoDownloads": null,
       "zenodoViews": null,
       "dataCiteDownloads": null,
@@ -141,13 +134,6 @@
       "pypiMonthly": null,
       "npmDownloads": null,
       "sources": {
-        "semanticScholar": {
-          "title": "Longitudinal brain structure changes in Parkinson’s disease: A replication study",
-          "citations": 11,
-          "influentialCitations": 0,
-          "year": 2023,
-          "url": "https://www.semanticscholar.org/paper/eafe98571ec6ec98e2eaf8a3feab819b7660c57e"
-        },
         "openAlex": {
           "title": "Longitudinal brain structure changes in Parkinson’s disease: A replication study",
           "citations": 14,
@@ -178,10 +164,10 @@
           "url": "https://doi.org/10.1371/journal.pone.0295069"
         },
         "plos": {
-          "total": 2449,
-          "pdf": 1439,
+          "total": 2453,
+          "pdf": 1442,
           "html": 739,
-          "xml": 271,
+          "xml": 272,
           "url": "https://doi.org/10.1371/journal.pone.0295069"
         },
         "ads": {
@@ -362,8 +348,8 @@
       "adsReads": 269,
       "biorxivPdfs": null,
       "biorxivViews": null,
-      "plosTotal": 2085,
-      "plosPdfs": 1406,
+      "plosTotal": 2090,
+      "plosPdfs": 1409,
       "zenodoDownloads": null,
       "zenodoViews": null,
       "dataCiteDownloads": null,
@@ -422,10 +408,10 @@
           "url": "https://doi.org/10.1371/journal.pone.0296725"
         },
         "plos": {
-          "total": 2085,
-          "pdf": 1406,
+          "total": 2090,
+          "pdf": 1409,
           "html": 360,
-          "xml": 319,
+          "xml": 321,
           "url": "https://doi.org/10.1371/journal.pone.0296725"
         },
         "ads": {
@@ -463,8 +449,8 @@
       "adsReads": 269,
       "biorxivPdfs": null,
       "biorxivViews": null,
-      "plosTotal": 2085,
-      "plosPdfs": 1406,
+      "plosTotal": 2090,
+      "plosPdfs": 1409,
       "zenodoDownloads": null,
       "zenodoViews": null,
       "dataCiteDownloads": null,
@@ -523,10 +509,10 @@
           "url": "https://doi.org/10.1371/journal.pone.0296725"
         },
         "plos": {
-          "total": 2085,
-          "pdf": 1406,
+          "total": 2090,
+          "pdf": 1409,
           "html": 360,
-          "xml": 319,
+          "xml": 321,
           "url": "https://doi.org/10.1371/journal.pone.0296725"
         },
         "ads": {
@@ -571,33 +557,21 @@
       "dataCiteDownloads": null,
       "dataCiteViews": null,
       "githubStars": 106,
-      "githubForks": 29,
-      "githubDownloads": 50,
+      "githubForks": null,
+      "githubDownloads": null,
       "githubClones": 979,
       "githubUniqueClones": 254,
       "githubViews": 89,
       "githubUniqueViews": 65,
       "githubRepos": null,
-      "dockerPulls": 5595,
+      "dockerPulls": 5611,
       "pypiDownloads": null,
       "pypiMonthly": null,
       "npmDownloads": null,
       "sources": {
-        "github": {
-          "title": "verificarlo/verificarlo",
-          "description": "A tool for debugging and assessing floating point precision and reproducibility.",
-          "stars": 106,
-          "forks": 29,
-          "downloads": 50,
-          "clones": null,
-          "uniqueClones": null,
-          "views": null,
-          "uniqueViews": null,
-          "url": "https://github.com/verificarlo/verificarlo"
-        },
         "docker": {
           "title": "verificarlo/verificarlo",
-          "pulls": 5595,
+          "pulls": 5611,
           "stars": 1,
           "url": "https://hub.docker.com/r/verificarlo/verificarlo"
         }
@@ -633,33 +607,21 @@
       "dataCiteDownloads": null,
       "dataCiteViews": null,
       "githubStars": 106,
-      "githubForks": 29,
-      "githubDownloads": 50,
+      "githubForks": null,
+      "githubDownloads": null,
       "githubClones": 979,
       "githubUniqueClones": 254,
       "githubViews": 89,
       "githubUniqueViews": 65,
       "githubRepos": null,
-      "dockerPulls": 5595,
+      "dockerPulls": 5611,
       "pypiDownloads": null,
       "pypiMonthly": null,
       "npmDownloads": null,
       "sources": {
-        "github": {
-          "title": "verificarlo/verificarlo",
-          "description": "A tool for debugging and assessing floating point precision and reproducibility.",
-          "stars": 106,
-          "forks": 29,
-          "downloads": 50,
-          "clones": null,
-          "uniqueClones": null,
-          "views": null,
-          "uniqueViews": null,
-          "url": "https://github.com/verificarlo/verificarlo"
-        },
         "docker": {
           "title": "verificarlo/verificarlo",
-          "pulls": 5595,
+          "pulls": 5611,
           "stars": 1,
           "url": "https://hub.docker.com/r/verificarlo/verificarlo"
         }
@@ -695,33 +657,21 @@
       "dataCiteDownloads": null,
       "dataCiteViews": null,
       "githubStars": 106,
-      "githubForks": 29,
-      "githubDownloads": 50,
+      "githubForks": null,
+      "githubDownloads": null,
       "githubClones": 979,
       "githubUniqueClones": 254,
       "githubViews": 89,
       "githubUniqueViews": 65,
       "githubRepos": null,
-      "dockerPulls": 5595,
+      "dockerPulls": 5611,
       "pypiDownloads": null,
       "pypiMonthly": null,
       "npmDownloads": null,
       "sources": {
-        "github": {
-          "title": "verificarlo/verificarlo",
-          "description": "A tool for debugging and assessing floating point precision and reproducibility.",
-          "stars": 106,
-          "forks": 29,
-          "downloads": 50,
-          "clones": null,
-          "uniqueClones": null,
-          "views": null,
-          "uniqueViews": null,
-          "url": "https://github.com/verificarlo/verificarlo"
-        },
         "docker": {
           "title": "verificarlo/verificarlo",
-          "pulls": 5595,
+          "pulls": 5611,
           "stars": 1,
           "url": "https://hub.docker.com/r/verificarlo/verificarlo"
         }
