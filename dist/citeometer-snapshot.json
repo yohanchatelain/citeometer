@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T06:09:07.273Z",
+  "generatedAt": "2026-12-11T06:08:16.740Z",
   "papers": {
     "doi:10.1371/journal.pone.0295069": {
       "title": "Longitudinal brain structure changes in Parkinson's disease: a replication study",
@@ -24,8 +24,8 @@
       "adsReads": 0,
       "biorxivPdfs": null,
       "biorxivViews": null,
-      "plosTotal": 2458,
-      "plosPdfs": 1446,
+      "plosTotal": 2464,
+      "plosPdfs": 1448,
       "zenodoDownloads": null,
       "zenodoViews": null,
       "dataCiteDownloads": null,
@@ -73,15 +73,16 @@
           "url": "https://doi.org/10.1371/journal.pone.0295069"
         },
         "plos": {
-          "total": 2458,
-          "pdf": 1446,
+          "total": 2464,
+          "pdf": 1448,
           "html": 739,
-          "xml": 273,
+          "xml": 277,
           "url": "https://doi.org/10.1371/journal.pone.0295069"
         },
         "ads": {
-          "recentReads": null,
-          "citations": null,
+          "title": "Longitudinal brain structure changes in Parkinson's disease: A replication study",
+          "recentReads": 0,
+          "citations": 2,
           "bibcode": "2024PLoSO..1995069S",
           "url": "https://ui.adsabs.harvard.edu/abs/2024PLoSO..1995069S/metrics"
         },
@@ -114,8 +115,8 @@
       "adsReads": 0,
       "biorxivPdfs": null,
       "biorxivViews": null,
-      "plosTotal": 2458,
-      "plosPdfs": 1446,
+      "plosTotal": 2464,
+      "plosPdfs": 1448,
       "zenodoDownloads": null,
       "zenodoViews": null,
       "dataCiteDownloads": null,
@@ -163,15 +164,16 @@
           "url": "https://doi.org/10.1371/journal.pone.0295069"
         },
         "plos": {
-          "total": 2458,
-          "pdf": 1446,
+          "total": 2464,
+          "pdf": 1448,
           "html": 739,
-          "xml": 273,
+          "xml": 277,
           "url": "https://doi.org/10.1371/journal.pone.0295069"
         },
         "ads": {
-          "recentReads": null,
-          "citations": null,
+          "title": "Longitudinal brain structure changes in Parkinson's disease: A replication study",
+          "recentReads": 0,
+          "citations": 2,
           "bibcode": "2024PLoSO..1995069S",
           "url": "https://ui.adsabs.harvard.edu/abs/2024PLoSO..1995069S/metrics"
         },
@@ -360,8 +362,8 @@
       "adsReads": 269,
       "biorxivPdfs": null,
       "biorxivViews": null,
-      "plosTotal": 2091,
-      "plosPdfs": 1409,
+      "plosTotal": 2111,
+      "plosPdfs": 1427,
       "zenodoDownloads": null,
       "zenodoViews": null,
       "dataCiteDownloads": null,
@@ -412,17 +414,11 @@
           "publisher": "Public Library of Science (PLoS)",
           "url": "https://doi.org/10.1371/journal.pone.0296725"
         },
-        "europePmc": {
-          "title": "Numerical stability of DeepGOPlus inference.",
-          "citations": 0,
-          "pmcid": "PMC10824456",
-          "url": "https://europepmc.org/article/PMC/PMC10824456"
-        },
         "plos": {
-          "total": 2091,
-          "pdf": 1409,
-          "html": 360,
-          "xml": 322,
+          "total": 2111,
+          "pdf": 1427,
+          "html": 361,
+          "xml": 323,
           "url": "https://doi.org/10.1371/journal.pone.0296725"
         },
         "ads": {
@@ -460,8 +456,8 @@
       "adsReads": 269,
       "biorxivPdfs": null,
       "biorxivViews": null,
-      "plosTotal": 2091,
-      "plosPdfs": 1409,
+      "plosTotal": 2111,
+      "plosPdfs": 1427,
       "zenodoDownloads": null,
       "zenodoViews": null,
       "dataCiteDownloads": null,
@@ -512,17 +508,11 @@
           "publisher": "Public Library of Science (PLoS)",
           "url": "https://doi.org/10.1371/journal.pone.0296725"
         },
-        "europePmc": {
-          "title": "Numerical stability of DeepGOPlus inference.",
-          "citations": 0,
-          "pmcid": "PMC10824456",
-          "url": "https://europepmc.org/article/PMC/PMC10824456"
-        },
         "plos": {
-          "total": 2091,
-          "pdf": 1409,
-          "html": 360,
-          "xml": 322,
+          "total": 2111,
+          "pdf": 1427,
+          "html": 361,
+          "xml": 323,
           "url": "https://doi.org/10.1371/journal.pone.0296725"
         },
         "ads": {
@@ -574,7 +564,7 @@
       "githubViews": 89,
       "githubUniqueViews": 65,
       "githubRepos": null,
-      "dockerPulls": 5612,
+      "dockerPulls": 5613,
       "pypiDownloads": null,
       "pypiMonthly": null,
       "npmDownloads": null,
@@ -593,7 +583,7 @@
         },
         "docker": {
           "title": "verificarlo/verificarlo",
-          "pulls": 5612,
+          "pulls": 5613,
           "stars": 1,
           "url": "https://hub.docker.com/r/verificarlo/verificarlo"
         }
@@ -636,7 +626,7 @@
       "githubViews": 89,
       "githubUniqueViews": 65,
       "githubRepos": null,
-      "dockerPulls": 5612,
+      "dockerPulls": 5613,
       "pypiDownloads": null,
       "pypiMonthly": null,
       "npmDownloads": null,
@@ -655,7 +645,7 @@
         },
         "docker": {
           "title": "verificarlo/verificarlo",
-          "pulls": 5612,
+          "pulls": 5613,
           "stars": 1,
           "url": "https://hub.docker.com/r/verificarlo/verificarlo"
         }
@@ -698,7 +688,7 @@
       "githubViews": 89,
       "githubUniqueViews": 65,
       "githubRepos": null,
-      "dockerPulls": 5612,
+      "dockerPulls": 5613,
       "pypiDownloads": null,
       "pypiMonthly": null,
       "npmDownloads": null,
@@ -717,7 +707,7 @@
         },
         "docker": {
           "title": "verificarlo/verificarlo",
-          "pulls": 5612,
+          "pulls": 5613,
           "stars": 1,
           "url": "https://hub.docker.com/r/verificarlo/verificarlo"
         }
