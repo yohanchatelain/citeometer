@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T06:07:33.822Z",
+  "generatedAt": "2026-12-13T06:08:00.904Z",
   "papers": {
     "doi:10.1371/journal.pone.0295069": {
       "title": "Longitudinal brain structure changes in Parkinson's disease: a replication study",
@@ -24,8 +24,8 @@
       "adsReads": 0,
       "biorxivPdfs": null,
       "biorxivViews": null,
-      "plosTotal": 2473,
-      "plosPdfs": 1453,
+      "plosTotal": 2478,
+      "plosPdfs": 1456,
       "zenodoDownloads": null,
       "zenodoViews": null,
       "dataCiteDownloads": null,
@@ -43,13 +43,6 @@
       "pypiMonthly": null,
       "npmDownloads": null,
       "sources": {
-        "semanticScholar": {
-          "title": "Longitudinal brain structure changes in Parkinson’s disease: A replication study",
-          "citations": 11,
-          "influentialCitations": 0,
-          "year": 2023,
-          "url": "https://www.semanticscholar.org/paper/eafe98571ec6ec98e2eaf8a3feab819b7660c57e"
-        },
         "openAlex": {
           "title": "Longitudinal brain structure changes in Parkinson’s disease: A replication study",
           "citations": 14,
@@ -79,17 +72,22 @@
           "publisher": "Public Library of Science (PLoS)",
           "url": "https://doi.org/10.1371/journal.pone.0295069"
         },
+        "europePmc": {
+          "title": "Longitudinal brain structure changes in Parkinson's disease: A replication study.",
+          "citations": 8,
+          "pmcid": "PMC10830012",
+          "url": "https://europepmc.org/article/PMC/PMC10830012"
+        },
         "plos": {
-          "total": 2473,
-          "pdf": 1453,
+          "total": 2478,
+          "pdf": 1456,
           "html": 739,
-          "xml": 281,
+          "xml": 283,
           "url": "https://doi.org/10.1371/journal.pone.0295069"
         },
         "ads": {
-          "title": "Longitudinal brain structure changes in Parkinson's disease: A replication study",
-          "recentReads": 0,
-          "citations": 2,
+          "recentReads": null,
+          "citations": null,
           "bibcode": "2024PLoSO..1995069S",
           "url": "https://ui.adsabs.harvard.edu/abs/2024PLoSO..1995069S/metrics"
         },
@@ -122,8 +120,8 @@
       "adsReads": 0,
       "biorxivPdfs": null,
       "biorxivViews": null,
-      "plosTotal": 2473,
-      "plosPdfs": 1453,
+      "plosTotal": 2478,
+      "plosPdfs": 1456,
       "zenodoDownloads": null,
       "zenodoViews": null,
       "dataCiteDownloads": null,
@@ -141,13 +139,6 @@
       "pypiMonthly": null,
       "npmDownloads": null,
       "sources": {
-        "semanticScholar": {
-          "title": "Longitudinal brain structure changes in Parkinson’s disease: A replication study",
-          "citations": 11,
-          "influentialCitations": 0,
-          "year": 2023,
-          "url": "https://www.semanticscholar.org/paper/eafe98571ec6ec98e2eaf8a3feab819b7660c57e"
-        },
         "openAlex": {
           "title": "Longitudinal brain structure changes in Parkinson’s disease: A replication study",
           "citations": 14,
@@ -177,17 +168,22 @@
           "publisher": "Public Library of Science (PLoS)",
           "url": "https://doi.org/10.1371/journal.pone.0295069"
         },
+        "europePmc": {
+          "title": "Longitudinal brain structure changes in Parkinson's disease: A replication study.",
+          "citations": 8,
+          "pmcid": "PMC10830012",
+          "url": "https://europepmc.org/article/PMC/PMC10830012"
+        },
         "plos": {
-          "total": 2473,
-          "pdf": 1453,
+          "total": 2478,
+          "pdf": 1456,
           "html": 739,
-          "xml": 281,
+          "xml": 283,
           "url": "https://doi.org/10.1371/journal.pone.0295069"
         },
         "ads": {
-          "title": "Longitudinal brain structure changes in Parkinson's disease: A replication study",
-          "recentReads": 0,
-          "citations": 2,
+          "recentReads": null,
+          "citations": null,
           "bibcode": "2024PLoSO..1995069S",
           "url": "https://ui.adsabs.harvard.edu/abs/2024PLoSO..1995069S/metrics"
         },
@@ -362,8 +358,8 @@
       "adsReads": 269,
       "biorxivPdfs": null,
       "biorxivViews": null,
-      "plosTotal": 2113,
-      "plosPdfs": 1428,
+      "plosTotal": 2130,
+      "plosPdfs": 1441,
       "zenodoDownloads": null,
       "zenodoViews": null,
       "dataCiteDownloads": null,
@@ -422,10 +418,10 @@
           "url": "https://doi.org/10.1371/journal.pone.0296725"
         },
         "plos": {
-          "total": 2113,
-          "pdf": 1428,
+          "total": 2130,
+          "pdf": 1441,
           "html": 361,
-          "xml": 324,
+          "xml": 328,
           "url": "https://doi.org/10.1371/journal.pone.0296725"
         },
         "ads": {
@@ -463,8 +459,8 @@
       "adsReads": 269,
       "biorxivPdfs": null,
       "biorxivViews": null,
-      "plosTotal": 2113,
-      "plosPdfs": 1428,
+      "plosTotal": 2130,
+      "plosPdfs": 1441,
       "zenodoDownloads": null,
       "zenodoViews": null,
       "dataCiteDownloads": null,
@@ -523,10 +519,10 @@
           "url": "https://doi.org/10.1371/journal.pone.0296725"
         },
         "plos": {
-          "total": 2113,
-          "pdf": 1428,
+          "total": 2130,
+          "pdf": 1441,
           "html": 361,
-          "xml": 324,
+          "xml": 328,
           "url": "https://doi.org/10.1371/journal.pone.0296725"
         },
         "ads": {
@@ -578,7 +574,7 @@
       "githubViews": 89,
       "githubUniqueViews": 65,
       "githubRepos": null,
-      "dockerPulls": 5668,
+      "dockerPulls": 5691,
       "pypiDownloads": null,
       "pypiMonthly": null,
       "npmDownloads": null,
@@ -597,7 +593,7 @@
         },
         "docker": {
           "title": "verificarlo/verificarlo",
-          "pulls": 5668,
+          "pulls": 5691,
           "stars": 1,
           "url": "https://hub.docker.com/r/verificarlo/verificarlo"
         }
@@ -640,7 +636,7 @@
       "githubViews": 89,
       "githubUniqueViews": 65,
       "githubRepos": null,
-      "dockerPulls": 5668,
+      "dockerPulls": 5691,
       "pypiDownloads": null,
       "pypiMonthly": null,
       "npmDownloads": null,
@@ -659,7 +655,7 @@
         },
         "docker": {
           "title": "verificarlo/verificarlo",
-          "pulls": 5668,
+          "pulls": 5691,
           "stars": 1,
           "url": "https://hub.docker.com/r/verificarlo/verificarlo"
         }
@@ -702,7 +698,7 @@
       "githubViews": 89,
       "githubUniqueViews": 65,
       "githubRepos": null,
-      "dockerPulls": 5668,
+      "dockerPulls": 5691,
       "pypiDownloads": null,
       "pypiMonthly": null,
       "npmDownloads": null,
@@ -721,7 +717,7 @@
         },
         "docker": {
           "title": "verificarlo/verificarlo",
-          "pulls": 5668,
+          "pulls": 5691,
           "stars": 1,
           "url": "https://hub.docker.com/r/verificarlo/verificarlo"
         }
