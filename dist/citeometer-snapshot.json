@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T06:11:13.410Z",
+  "generatedAt": "2026-12-15T06:08:27.882Z",
   "papers": {
     "doi:10.1371/journal.pone.0295069": {
       "title": "Longitudinal brain structure changes in Parkinson's disease: a replication study",
@@ -18,14 +18,14 @@
       "citations": 14,
       "influentialCitations": 0,
       "openAlexCitations": 14,
-      "crossrefCitations": 12,
+      "crossrefCitations": 13,
       "dataCiteCitations": null,
       "openCitationsCount": 6,
       "adsReads": 0,
       "biorxivPdfs": null,
       "biorxivViews": null,
-      "plosTotal": 2482,
-      "plosPdfs": 1459,
+      "plosTotal": 2495,
+      "plosPdfs": 1463,
       "zenodoDownloads": null,
       "zenodoViews": null,
       "dataCiteDownloads": null,
@@ -43,13 +43,6 @@
       "pypiMonthly": null,
       "npmDownloads": null,
       "sources": {
-        "semanticScholar": {
-          "title": "Longitudinal brain structure changes in Parkinson’s disease: A replication study",
-          "citations": 11,
-          "influentialCitations": 0,
-          "year": 2023,
-          "url": "https://www.semanticscholar.org/paper/eafe98571ec6ec98e2eaf8a3feab819b7660c57e"
-        },
         "openAlex": {
           "title": "Longitudinal brain structure changes in Parkinson’s disease: A replication study",
           "citations": 14,
@@ -74,16 +67,22 @@
         },
         "crossref": {
           "title": "Longitudinal brain structure changes in Parkinson’s disease: A replication study",
-          "citations": 12,
+          "citations": 13,
           "referencesCount": 25,
           "publisher": "Public Library of Science (PLoS)",
           "url": "https://doi.org/10.1371/journal.pone.0295069"
         },
+        "europePmc": {
+          "title": "Longitudinal brain structure changes in Parkinson's disease: A replication study.",
+          "citations": 8,
+          "pmcid": "PMC10830012",
+          "url": "https://europepmc.org/article/PMC/PMC10830012"
+        },
         "plos": {
-          "total": 2482,
-          "pdf": 1459,
-          "html": 739,
-          "xml": 284,
+          "total": 2495,
+          "pdf": 1463,
+          "html": 743,
+          "xml": 289,
           "url": "https://doi.org/10.1371/journal.pone.0295069"
         },
         "ads": {
@@ -116,14 +115,14 @@
       "citations": 14,
       "influentialCitations": 0,
       "openAlexCitations": 14,
-      "crossrefCitations": 12,
+      "crossrefCitations": 13,
       "dataCiteCitations": null,
       "openCitationsCount": 6,
       "adsReads": 0,
       "biorxivPdfs": null,
       "biorxivViews": null,
-      "plosTotal": 2482,
-      "plosPdfs": 1459,
+      "plosTotal": 2495,
+      "plosPdfs": 1463,
       "zenodoDownloads": null,
       "zenodoViews": null,
       "dataCiteDownloads": null,
@@ -141,13 +140,6 @@
       "pypiMonthly": null,
       "npmDownloads": null,
       "sources": {
-        "semanticScholar": {
-          "title": "Longitudinal brain structure changes in Parkinson’s disease: A replication study",
-          "citations": 11,
-          "influentialCitations": 0,
-          "year": 2023,
-          "url": "https://www.semanticscholar.org/paper/eafe98571ec6ec98e2eaf8a3feab819b7660c57e"
-        },
         "openAlex": {
           "title": "Longitudinal brain structure changes in Parkinson’s disease: A replication study",
           "citations": 14,
@@ -172,16 +164,22 @@
         },
         "crossref": {
           "title": "Longitudinal brain structure changes in Parkinson’s disease: A replication study",
-          "citations": 12,
+          "citations": 13,
           "referencesCount": 25,
           "publisher": "Public Library of Science (PLoS)",
           "url": "https://doi.org/10.1371/journal.pone.0295069"
         },
+        "europePmc": {
+          "title": "Longitudinal brain structure changes in Parkinson's disease: A replication study.",
+          "citations": 8,
+          "pmcid": "PMC10830012",
+          "url": "https://europepmc.org/article/PMC/PMC10830012"
+        },
         "plos": {
-          "total": 2482,
-          "pdf": 1459,
-          "html": 739,
-          "xml": 284,
+          "total": 2495,
+          "pdf": 1463,
+          "html": 743,
+          "xml": 289,
           "url": "https://doi.org/10.1371/journal.pone.0295069"
         },
         "ads": {
@@ -239,13 +237,6 @@
       "pypiMonthly": null,
       "npmDownloads": null,
       "sources": {
-        "semanticScholar": {
-          "title": "Stochastic Rounding in Low-Precision Transformer Inference: A Variable-Precision Emulation Study of a Small GPT-2",
-          "citations": 3,
-          "influentialCitations": 0,
-          "year": 2026,
-          "url": "https://www.semanticscholar.org/paper/0110396e7d85c64314ad096bfcdca36e02301b0a"
-        },
         "openAlex": {
           "title": "Stochastic Rounding in Low-Precision Transformer Inference: A Variable-Precision Emulation Study of a Small GPT-2",
           "citations": 3,
@@ -317,13 +308,6 @@
       "pypiMonthly": null,
       "npmDownloads": null,
       "sources": {
-        "semanticScholar": {
-          "title": "Stochastic Rounding in Low-Precision Transformer Inference: A Variable-Precision Emulation Study of a Small GPT-2",
-          "citations": 3,
-          "influentialCitations": 0,
-          "year": 2026,
-          "url": "https://www.semanticscholar.org/paper/0110396e7d85c64314ad096bfcdca36e02301b0a"
-        },
         "openAlex": {
           "title": "Stochastic Rounding in Low-Precision Transformer Inference: A Variable-Precision Emulation Study of a Small GPT-2",
           "citations": 3,
@@ -376,8 +360,8 @@
       "adsReads": 269,
       "biorxivPdfs": null,
       "biorxivViews": null,
-      "plosTotal": 2134,
-      "plosPdfs": 1442,
+      "plosTotal": 2144,
+      "plosPdfs": 1449,
       "zenodoDownloads": null,
       "zenodoViews": null,
       "dataCiteDownloads": null,
@@ -395,6 +379,13 @@
       "pypiMonthly": null,
       "npmDownloads": null,
       "sources": {
+        "semanticScholar": {
+          "title": "Numerical stability of DeepGOPlus inference",
+          "citations": 4,
+          "influentialCitations": 0,
+          "year": 2022,
+          "url": "https://www.semanticscholar.org/paper/30d63561bc582cded3e6cd9c79491608ed0a7669"
+        },
         "openAlex": {
           "title": "Numerical stability of DeepGOPlus inference",
           "citations": 4,
@@ -428,11 +419,17 @@
           "publisher": "Public Library of Science (PLoS)",
           "url": "https://doi.org/10.1371/journal.pone.0296725"
         },
+        "europePmc": {
+          "title": "Numerical stability of DeepGOPlus inference.",
+          "citations": 0,
+          "pmcid": "PMC10824456",
+          "url": "https://europepmc.org/article/PMC/PMC10824456"
+        },
         "plos": {
-          "total": 2134,
-          "pdf": 1442,
+          "total": 2144,
+          "pdf": 1449,
           "html": 361,
-          "xml": 331,
+          "xml": 334,
           "url": "https://doi.org/10.1371/journal.pone.0296725"
         },
         "ads": {
@@ -470,8 +467,8 @@
       "adsReads": 269,
       "biorxivPdfs": null,
       "biorxivViews": null,
-      "plosTotal": 2134,
-      "plosPdfs": 1442,
+      "plosTotal": 2144,
+      "plosPdfs": 1449,
       "zenodoDownloads": null,
       "zenodoViews": null,
       "dataCiteDownloads": null,
@@ -489,6 +486,13 @@
       "pypiMonthly": null,
       "npmDownloads": null,
       "sources": {
+        "semanticScholar": {
+          "title": "Numerical stability of DeepGOPlus inference",
+          "citations": 4,
+          "influentialCitations": 0,
+          "year": 2022,
+          "url": "https://www.semanticscholar.org/paper/30d63561bc582cded3e6cd9c79491608ed0a7669"
+        },
         "openAlex": {
           "title": "Numerical stability of DeepGOPlus inference",
           "citations": 4,
@@ -522,11 +526,17 @@
           "publisher": "Public Library of Science (PLoS)",
           "url": "https://doi.org/10.1371/journal.pone.0296725"
         },
+        "europePmc": {
+          "title": "Numerical stability of DeepGOPlus inference.",
+          "citations": 0,
+          "pmcid": "PMC10824456",
+          "url": "https://europepmc.org/article/PMC/PMC10824456"
+        },
         "plos": {
-          "total": 2134,
-          "pdf": 1442,
+          "total": 2144,
+          "pdf": 1449,
           "html": 361,
-          "xml": 331,
+          "xml": 334,
           "url": "https://doi.org/10.1371/journal.pone.0296725"
         },
         "ads": {
@@ -578,7 +588,7 @@
       "githubViews": 89,
       "githubUniqueViews": 65,
       "githubRepos": null,
-      "dockerPulls": 5720,
+      "dockerPulls": 5723,
       "pypiDownloads": null,
       "pypiMonthly": null,
       "npmDownloads": null,
@@ -597,7 +607,7 @@
         },
         "docker": {
           "title": "verificarlo/verificarlo",
-          "pulls": 5720,
+          "pulls": 5723,
           "stars": 1,
           "url": "https://hub.docker.com/r/verificarlo/verificarlo"
         }
@@ -640,7 +650,7 @@
       "githubViews": 89,
       "githubUniqueViews": 65,
       "githubRepos": null,
-      "dockerPulls": 5720,
+      "dockerPulls": 5723,
       "pypiDownloads": null,
       "pypiMonthly": null,
       "npmDownloads": null,
@@ -659,7 +669,7 @@
         },
         "docker": {
           "title": "verificarlo/verificarlo",
-          "pulls": 5720,
+          "pulls": 5723,
           "stars": 1,
           "url": "https://hub.docker.com/r/verificarlo/verificarlo"
         }
@@ -702,7 +712,7 @@
       "githubViews": 89,
       "githubUniqueViews": 65,
       "githubRepos": null,
-      "dockerPulls": 5720,
+      "dockerPulls": 5723,
       "pypiDownloads": null,
       "pypiMonthly": null,
       "npmDownloads": null,
@@ -721,7 +731,7 @@
         },
         "docker": {
           "title": "verificarlo/verificarlo",
-          "pulls": 5720,
+          "pulls": 5723,
           "stars": 1,
           "url": "https://hub.docker.com/r/verificarlo/verificarlo"
         }
