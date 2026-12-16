@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T06:08:27.882Z",
+  "generatedAt": "2026-12-16T06:06:32.404Z",
   "papers": {
     "doi:10.1371/journal.pone.0295069": {
       "title": "Longitudinal brain structure changes in Parkinson's disease: a replication study",
@@ -15,17 +15,17 @@
       "publishedDoi": null,
       "isOa": true,
       "oaStatus": "gold",
-      "citations": 14,
+      "citations": 15,
       "influentialCitations": 0,
-      "openAlexCitations": 14,
+      "openAlexCitations": 15,
       "crossrefCitations": 13,
       "dataCiteCitations": null,
       "openCitationsCount": 6,
       "adsReads": 0,
       "biorxivPdfs": null,
       "biorxivViews": null,
-      "plosTotal": 2495,
-      "plosPdfs": 1463,
+      "plosTotal": 2502,
+      "plosPdfs": 1467,
       "zenodoDownloads": null,
       "zenodoViews": null,
       "dataCiteDownloads": null,
@@ -45,14 +45,14 @@
       "sources": {
         "openAlex": {
           "title": "Longitudinal brain structure changes in Parkinson’s disease: A replication study",
-          "citations": 14,
+          "citations": 15,
           "isOa": true,
           "oaStatus": "gold",
           "year": 2024,
           "countsByYear": [
             {
               "year": 2026,
-              "cited_by_count": 8
+              "cited_by_count": 9
             },
             {
               "year": 2025,
@@ -72,17 +72,11 @@
           "publisher": "Public Library of Science (PLoS)",
           "url": "https://doi.org/10.1371/journal.pone.0295069"
         },
-        "europePmc": {
-          "title": "Longitudinal brain structure changes in Parkinson's disease: A replication study.",
-          "citations": 8,
-          "pmcid": "PMC10830012",
-          "url": "https://europepmc.org/article/PMC/PMC10830012"
-        },
         "plos": {
-          "total": 2495,
-          "pdf": 1463,
+          "total": 2502,
+          "pdf": 1467,
           "html": 743,
-          "xml": 289,
+          "xml": 292,
           "url": "https://doi.org/10.1371/journal.pone.0295069"
         },
         "ads": {
@@ -112,17 +106,17 @@
       "publishedDoi": null,
       "isOa": true,
       "oaStatus": "gold",
-      "citations": 14,
+      "citations": 15,
       "influentialCitations": 0,
-      "openAlexCitations": 14,
+      "openAlexCitations": 15,
       "crossrefCitations": 13,
       "dataCiteCitations": null,
       "openCitationsCount": 6,
       "adsReads": 0,
       "biorxivPdfs": null,
       "biorxivViews": null,
-      "plosTotal": 2495,
-      "plosPdfs": 1463,
+      "plosTotal": 2502,
+      "plosPdfs": 1467,
       "zenodoDownloads": null,
       "zenodoViews": null,
       "dataCiteDownloads": null,
@@ -142,14 +136,14 @@
       "sources": {
         "openAlex": {
           "title": "Longitudinal brain structure changes in Parkinson’s disease: A replication study",
-          "citations": 14,
+          "citations": 15,
           "isOa": true,
           "oaStatus": "gold",
           "year": 2024,
           "countsByYear": [
             {
               "year": 2026,
-              "cited_by_count": 8
+              "cited_by_count": 9
             },
             {
               "year": 2025,
@@ -169,17 +163,11 @@
           "publisher": "Public Library of Science (PLoS)",
           "url": "https://doi.org/10.1371/journal.pone.0295069"
         },
-        "europePmc": {
-          "title": "Longitudinal brain structure changes in Parkinson's disease: A replication study.",
-          "citations": 8,
-          "pmcid": "PMC10830012",
-          "url": "https://europepmc.org/article/PMC/PMC10830012"
-        },
         "plos": {
-          "total": 2495,
-          "pdf": 1463,
+          "total": 2502,
+          "pdf": 1467,
           "html": 743,
-          "xml": 289,
+          "xml": 292,
           "url": "https://doi.org/10.1371/journal.pone.0295069"
         },
         "ads": {
@@ -360,8 +348,8 @@
       "adsReads": 269,
       "biorxivPdfs": null,
       "biorxivViews": null,
-      "plosTotal": 2144,
-      "plosPdfs": 1449,
+      "plosTotal": 2147,
+      "plosPdfs": 1451,
       "zenodoDownloads": null,
       "zenodoViews": null,
       "dataCiteDownloads": null,
@@ -419,17 +407,11 @@
           "publisher": "Public Library of Science (PLoS)",
           "url": "https://doi.org/10.1371/journal.pone.0296725"
         },
-        "europePmc": {
-          "title": "Numerical stability of DeepGOPlus inference.",
-          "citations": 0,
-          "pmcid": "PMC10824456",
-          "url": "https://europepmc.org/article/PMC/PMC10824456"
-        },
         "plos": {
-          "total": 2144,
-          "pdf": 1449,
+          "total": 2147,
+          "pdf": 1451,
           "html": 361,
-          "xml": 334,
+          "xml": 335,
           "url": "https://doi.org/10.1371/journal.pone.0296725"
         },
         "ads": {
@@ -467,8 +449,8 @@
       "adsReads": 269,
       "biorxivPdfs": null,
       "biorxivViews": null,
-      "plosTotal": 2144,
-      "plosPdfs": 1449,
+      "plosTotal": 2147,
+      "plosPdfs": 1451,
       "zenodoDownloads": null,
       "zenodoViews": null,
       "dataCiteDownloads": null,
@@ -526,17 +508,11 @@
           "publisher": "Public Library of Science (PLoS)",
           "url": "https://doi.org/10.1371/journal.pone.0296725"
         },
-        "europePmc": {
-          "title": "Numerical stability of DeepGOPlus inference.",
-          "citations": 0,
-          "pmcid": "PMC10824456",
-          "url": "https://europepmc.org/article/PMC/PMC10824456"
-        },
         "plos": {
-          "total": 2144,
-          "pdf": 1449,
+          "total": 2147,
+          "pdf": 1451,
           "html": 361,
-          "xml": 334,
+          "xml": 335,
           "url": "https://doi.org/10.1371/journal.pone.0296725"
         },
         "ads": {
@@ -588,7 +564,7 @@
       "githubViews": 89,
       "githubUniqueViews": 65,
       "githubRepos": null,
-      "dockerPulls": 5723,
+      "dockerPulls": 5725,
       "pypiDownloads": null,
       "pypiMonthly": null,
       "npmDownloads": null,
@@ -607,7 +583,7 @@
         },
         "docker": {
           "title": "verificarlo/verificarlo",
-          "pulls": 5723,
+          "pulls": 5725,
           "stars": 1,
           "url": "https://hub.docker.com/r/verificarlo/verificarlo"
         }
@@ -650,7 +626,7 @@
       "githubViews": 89,
       "githubUniqueViews": 65,
       "githubRepos": null,
-      "dockerPulls": 5723,
+      "dockerPulls": 5725,
       "pypiDownloads": null,
       "pypiMonthly": null,
       "npmDownloads": null,
@@ -669,7 +645,7 @@
         },
         "docker": {
           "title": "verificarlo/verificarlo",
-          "pulls": 5723,
+          "pulls": 5725,
           "stars": 1,
           "url": "https://hub.docker.com/r/verificarlo/verificarlo"
         }
@@ -712,7 +688,7 @@
       "githubViews": 89,
       "githubUniqueViews": 65,
       "githubRepos": null,
-      "dockerPulls": 5723,
+      "dockerPulls": 5725,
       "pypiDownloads": null,
       "pypiMonthly": null,
       "npmDownloads": null,
@@ -731,7 +707,7 @@
         },
         "docker": {
           "title": "verificarlo/verificarlo",
-          "pulls": 5723,
+          "pulls": 5725,
           "stars": 1,
           "url": "https://hub.docker.com/r/verificarlo/verificarlo"
         }
