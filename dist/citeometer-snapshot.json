@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T06:09:31.507Z",
+  "generatedAt": "2026-12-22T06:07:19.047Z",
   "papers": {
     "doi:10.1371/journal.pone.0295069": {
       "title": "Longitudinal brain structure changes in Parkinson's disease: a replication study",
@@ -24,8 +24,8 @@
       "adsReads": 0,
       "biorxivPdfs": null,
       "biorxivViews": null,
-      "plosTotal": 2524,
-      "plosPdfs": 1483,
+      "plosTotal": 2528,
+      "plosPdfs": 1487,
       "zenodoDownloads": null,
       "zenodoViews": null,
       "dataCiteDownloads": null,
@@ -79,8 +79,8 @@
           "url": "https://europepmc.org/article/PMC/PMC10830012"
         },
         "plos": {
-          "total": 2524,
-          "pdf": 1483,
+          "total": 2528,
+          "pdf": 1487,
           "html": 746,
           "xml": 295,
           "url": "https://doi.org/10.1371/journal.pone.0295069"
@@ -121,8 +121,8 @@
       "adsReads": 0,
       "biorxivPdfs": null,
       "biorxivViews": null,
-      "plosTotal": 2524,
-      "plosPdfs": 1483,
+      "plosTotal": 2528,
+      "plosPdfs": 1487,
       "zenodoDownloads": null,
       "zenodoViews": null,
       "dataCiteDownloads": null,
@@ -176,8 +176,8 @@
           "url": "https://europepmc.org/article/PMC/PMC10830012"
         },
         "plos": {
-          "total": 2524,
-          "pdf": 1483,
+          "total": 2528,
+          "pdf": 1487,
           "html": 746,
           "xml": 295,
           "url": "https://doi.org/10.1371/journal.pone.0295069"
@@ -237,13 +237,6 @@
       "pypiMonthly": null,
       "npmDownloads": null,
       "sources": {
-        "semanticScholar": {
-          "title": "Stochastic Rounding in Low-Precision Transformer Inference: A Variable-Precision Emulation Study of a Small GPT-2",
-          "citations": 3,
-          "influentialCitations": 0,
-          "year": 2026,
-          "url": "https://www.semanticscholar.org/paper/0110396e7d85c64314ad096bfcdca36e02301b0a"
-        },
         "openAlex": {
           "title": "Stochastic Rounding in Low-Precision Transformer Inference: A Variable-Precision Emulation Study of a Small GPT-2",
           "citations": 3,
@@ -315,13 +308,6 @@
       "pypiMonthly": null,
       "npmDownloads": null,
       "sources": {
-        "semanticScholar": {
-          "title": "Stochastic Rounding in Low-Precision Transformer Inference: A Variable-Precision Emulation Study of a Small GPT-2",
-          "citations": 3,
-          "influentialCitations": 0,
-          "year": 2026,
-          "url": "https://www.semanticscholar.org/paper/0110396e7d85c64314ad096bfcdca36e02301b0a"
-        },
         "openAlex": {
           "title": "Stochastic Rounding in Low-Precision Transformer Inference: A Variable-Precision Emulation Study of a Small GPT-2",
           "citations": 3,
@@ -374,8 +360,8 @@
       "adsReads": 269,
       "biorxivPdfs": null,
       "biorxivViews": null,
-      "plosTotal": 2168,
-      "plosPdfs": 1466,
+      "plosTotal": 2173,
+      "plosPdfs": 1468,
       "zenodoDownloads": null,
       "zenodoViews": null,
       "dataCiteDownloads": null,
@@ -393,6 +379,13 @@
       "pypiMonthly": null,
       "npmDownloads": null,
       "sources": {
+        "semanticScholar": {
+          "title": "Numerical stability of DeepGOPlus inference",
+          "citations": 4,
+          "influentialCitations": 0,
+          "year": 2022,
+          "url": "https://www.semanticscholar.org/paper/30d63561bc582cded3e6cd9c79491608ed0a7669"
+        },
         "openAlex": {
           "title": "Numerical stability of DeepGOPlus inference",
           "citations": 5,
@@ -433,10 +426,10 @@
           "url": "https://europepmc.org/article/PMC/PMC10824456"
         },
         "plos": {
-          "total": 2168,
-          "pdf": 1466,
-          "html": 362,
-          "xml": 340,
+          "total": 2173,
+          "pdf": 1468,
+          "html": 363,
+          "xml": 342,
           "url": "https://doi.org/10.1371/journal.pone.0296725"
         },
         "ads": {
@@ -474,8 +467,8 @@
       "adsReads": 269,
       "biorxivPdfs": null,
       "biorxivViews": null,
-      "plosTotal": 2168,
-      "plosPdfs": 1466,
+      "plosTotal": 2173,
+      "plosPdfs": 1468,
       "zenodoDownloads": null,
       "zenodoViews": null,
       "dataCiteDownloads": null,
@@ -493,6 +486,13 @@
       "pypiMonthly": null,
       "npmDownloads": null,
       "sources": {
+        "semanticScholar": {
+          "title": "Numerical stability of DeepGOPlus inference",
+          "citations": 4,
+          "influentialCitations": 0,
+          "year": 2022,
+          "url": "https://www.semanticscholar.org/paper/30d63561bc582cded3e6cd9c79491608ed0a7669"
+        },
         "openAlex": {
           "title": "Numerical stability of DeepGOPlus inference",
           "citations": 5,
@@ -533,10 +533,10 @@
           "url": "https://europepmc.org/article/PMC/PMC10824456"
         },
         "plos": {
-          "total": 2168,
-          "pdf": 1466,
-          "html": 362,
-          "xml": 340,
+          "total": 2173,
+          "pdf": 1468,
+          "html": 363,
+          "xml": 342,
           "url": "https://doi.org/10.1371/journal.pone.0296725"
         },
         "ads": {
@@ -588,7 +588,7 @@
       "githubViews": 89,
       "githubUniqueViews": 65,
       "githubRepos": null,
-      "dockerPulls": 5798,
+      "dockerPulls": 5814,
       "pypiDownloads": null,
       "pypiMonthly": null,
       "npmDownloads": null,
@@ -607,7 +607,7 @@
         },
         "docker": {
           "title": "verificarlo/verificarlo",
-          "pulls": 5798,
+          "pulls": 5814,
           "stars": 1,
           "url": "https://hub.docker.com/r/verificarlo/verificarlo"
         }
@@ -650,7 +650,7 @@
       "githubViews": 89,
       "githubUniqueViews": 65,
       "githubRepos": null,
-      "dockerPulls": 5798,
+      "dockerPulls": 5814,
       "pypiDownloads": null,
       "pypiMonthly": null,
       "npmDownloads": null,
@@ -669,7 +669,7 @@
         },
         "docker": {
           "title": "verificarlo/verificarlo",
-          "pulls": 5798,
+          "pulls": 5814,
           "stars": 1,
           "url": "https://hub.docker.com/r/verificarlo/verificarlo"
         }
@@ -712,7 +712,7 @@
       "githubViews": 89,
       "githubUniqueViews": 65,
       "githubRepos": null,
-      "dockerPulls": 5798,
+      "dockerPulls": 5814,
       "pypiDownloads": null,
       "pypiMonthly": null,
       "npmDownloads": null,
@@ -731,7 +731,7 @@
         },
         "docker": {
           "title": "verificarlo/verificarlo",
-          "pulls": 5798,
+          "pulls": 5814,
           "stars": 1,
           "url": "https://hub.docker.com/r/verificarlo/verificarlo"
         }
